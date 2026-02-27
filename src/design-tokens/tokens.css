@@ -1,0 +1,78 @@
+/* FIGMA TOKEN MAP
+ * Every variable here maps to a Figma variable.
+ * Update in Figma -> update here -> entire site updates.
+ * Naming: --hc-{category}-{property}-{variant}
+ */
+
+:root {
+  /* === Colors: Primitives === */
+  --hc-color-cream: #FFF8F0;
+  --hc-color-warm-white: #FEFCF8;
+  --hc-color-cookie-tan: #D4A574;
+  --hc-color-cookie-dark: #8B6914;
+  --hc-color-brown-butter: #6B4226;
+  --hc-color-espresso: #2C1A0F;
+  --hc-color-cat-black: #1A1A1A;
+  --hc-color-accent: #E8854A;
+  --hc-color-accent-warm: #F4A460;
+
+  /* === Colors: Semantic === */
+  --hc-color-bg-primary: var(--hc-color-cream);
+  --hc-color-bg-secondary: var(--hc-color-warm-white);
+  --hc-color-bg-accent: var(--hc-color-cookie-tan);
+  --hc-color-text-primary: var(--hc-color-espresso);
+  --hc-color-text-secondary: var(--hc-color-brown-butter);
+  --hc-color-text-on-dark: var(--hc-color-cream);
+  --hc-color-border: var(--hc-color-cookie-tan);
+  --hc-color-cta: var(--hc-color-accent);
+  --hc-color-cta-hover: var(--hc-color-accent-warm);
+
+  /* === Typography === */
+  --hc-font-heading: Georgia, serif;
+  --hc-font-body: system-ui, sans-serif;
+  --hc-font-fortune: Georgia, serif;
+
+  --hc-text-xs: 0.75rem;
+  --hc-text-sm: 0.875rem;
+  --hc-text-base: 1rem;
+  --hc-text-lg: 1.125rem;
+  --hc-text-xl: 1.25rem;
+  --hc-text-2xl: 1.5rem;
+  --hc-text-3xl: 1.875rem;
+  --hc-text-4xl: 2.25rem;
+  --hc-text-5xl: 3rem;
+
+  --hc-leading-tight: 1.15;
+  --hc-leading-normal: 1.5;
+  --hc-leading-relaxed: 1.75;
+
+  /* === Spacing === */
+  --hc-space-xs: 0.25rem;
+  --hc-space-sm: 0.5rem;
+  --hc-space-md: 1rem;
+  --hc-space-lg: 1.5rem;
+  --hc-space-xl: 2rem;
+  --hc-space-2xl: 3rem;
+  --hc-space-3xl: 4rem;
+  --hc-space-4xl: 6rem;
+  --hc-space-section: 5rem;
+
+  /* === Border Radius === */
+  --hc-radius-sm: 0.25rem;
+  --hc-radius-md: 0.5rem;
+  --hc-radius-lg: 1rem;
+  --hc-radius-xl: 1.5rem;
+  --hc-radius-full: 9999px;
+
+  /* === Shadows === */
+  --hc-shadow-sm: 0 1px 2px rgba(44, 26, 15, 0.08);
+  --hc-shadow-md: 0 4px 12px rgba(44, 26, 15, 0.12);
+  --hc-shadow-lg: 0 8px 24px rgba(44, 26, 15, 0.16);
+  --hc-shadow-cookie: 0 4px 16px rgba(139, 105, 20, 0.2);
+
+  /* === Transitions === */
+  --hc-ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --hc-duration-fast: 150ms;
+  --hc-duration-normal: 250ms;
+  --hc-duration-slow: 400ms;
+}

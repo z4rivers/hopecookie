@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import "./design-tokens/tokens.css";
+
+@theme {
+  --color-hc-cream: var(--hc-color-cream);
+  --color-hc-warm-white: var(--hc-color-warm-white);
+  --color-hc-cookie-tan: var(--hc-color-cookie-tan);
+  --color-hc-cookie-dark: var(--hc-color-cookie-dark);
+  --color-hc-brown-butter: var(--hc-color-brown-butter);
+  --color-hc-espresso: var(--hc-color-espresso);
+  --color-hc-cat-black: var(--hc-color-cat-black);
+  --color-hc-accent: var(--hc-color-accent);
+  --color-hc-accent-warm: var(--hc-color-accent-warm);
+
+  --font-heading: var(--hc-font-heading);
+  --font-body: var(--hc-font-body);
+  --font-fortune: var(--hc-font-fortune);
+
+  --radius-sm: var(--hc-radius-sm);
+  --radius-md: var(--hc-radius-md);
+  --radius-lg: var(--hc-radius-lg);
+  --radius-xl: var(--hc-radius-xl);
+
+  --shadow-sm: var(--hc-shadow-sm);
+  --shadow-md: var(--hc-shadow-md);
+  --shadow-lg: var(--hc-shadow-lg);
+  --shadow-cookie: var(--hc-shadow-cookie);
+}
+
+@layer base {
+  html, body {
+    background-color: var(--hc-color-bg-primary);
+    color: var(--hc-color-text-primary);
+    font-family: var(--hc-font-body);
+    line-height: var(--hc-leading-normal);
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+}
